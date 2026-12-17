@@ -88,13 +88,13 @@ Um sistema completo para gerenciar cartões de crédito, despesas, parcelamentos
 
 UI moderna usando:
 **Next.js App Router · Tailwind · shadcn/ui**
-🔗 **[Repositório Frontend](https://github.com/felippe-fernandes/credit_card_planner_frontend)**
+🔗 **[Repositório Frontend](https://github.com/felippe-fernandes/credit-card-planner-web)**
 
 ### **Backend — Next.js API**
 
 Autenticação, regras de negócio e integrações com:
 **Prisma · Supabase · Next.js API routes**
-🔗 **[Repositório Backend](https://github.com/felippe-fernandes/credit_card_planner_backend)**
+🔗 **[Repositório Backend](https://github.com/felippe-fernandes/credit-card-planner-api)**
 
 ---
 
